@@ -3,3 +3,4 @@
 Other problems libraries:
 
 - https://github.com/lanl-ansi/MINLPLib.jl
+- https://github.com/tpapp/NonlinearTestProblems.jl
