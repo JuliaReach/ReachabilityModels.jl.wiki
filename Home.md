@@ -6,3 +6,5 @@ Other problems libraries:
 - https://github.com/tpapp/NonlinearTestProblems.jl
 
 - https://github.com/SciML/CellMLToolkit.jl
+
+- http://www.nonlinearbenchmark.org/
