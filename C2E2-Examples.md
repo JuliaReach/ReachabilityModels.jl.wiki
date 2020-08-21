@@ -5,7 +5,7 @@
 - [x] Jet Engine # Broken (doesn't solve)
 - [x] Linear Thermostat
 - [x] Navigation System # Broken (I don't know how to do the invariants)
-- [ ] Powertrain Control
+- [x] Powertrain Control # Broken (Polyhedra fails?)
 - [ ] Helicopter
 - [ ] Robot Arm
 - [ ] Van der Pol
