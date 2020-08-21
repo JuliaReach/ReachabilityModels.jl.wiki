@@ -2,7 +2,7 @@
 - [x] Brusselator
 - [x] Buckling Column
 - [x] Cardiac Cell # Broken
-- [ ] Jet Engine
+- [x] Jet Engine # Broken
 - [x] Linear Thermostat
 - [ ] Navigation System
 - [ ] Powertrain Control
