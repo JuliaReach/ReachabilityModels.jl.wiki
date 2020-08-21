@@ -1,0 +1,11 @@
+- [ ] Adaptive Curies Control
+- [x] Brusselator
+- [x] Buckling Column
+- [x] Cardiac Cell # Broken
+- [ ] Jet Engine
+- [x] Linear Thermostat
+- [ ] Navigation System
+- [ ] Powertrain Control
+- [ ] Helicopter
+- [ ] Robot Arm
+- [ ] Van der Pol
