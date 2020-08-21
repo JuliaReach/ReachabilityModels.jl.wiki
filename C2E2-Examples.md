@@ -1,10 +1,10 @@
 - [ ] Adaptive Curies Control
 - [x] Brusselator
 - [x] Buckling Column
-- [x] Cardiac Cell # Broken
-- [x] Jet Engine # Broken
+- [x] Cardiac Cell # Broken (doesn't solve)
+- [x] Jet Engine # Broken (doesn't solve)
 - [x] Linear Thermostat
-- [ ] Navigation System
+- [x] Navigation System # Broken (I don't know how to do the invariants)
 - [ ] Powertrain Control
 - [ ] Helicopter
 - [ ] Robot Arm
