@@ -6,6 +6,6 @@
 - [x] Linear Thermostat
 - [x] Navigation System # Broken (I don't know how to do the invariants)
 - [x] Powertrain Control # Broken (Polyhedra fails?)
-- [ ] Helicopter
-- [ ] Robot Arm
+- [ ] Helicopter (Can't find the matrix)
+- [x] Robot Arm
 - [ ] Van der Pol
