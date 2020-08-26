@@ -8,3 +8,5 @@ Other problems libraries:
 - https://github.com/SciML/CellMLToolkit.jl
 
 - http://www.nonlinearbenchmark.org/
+
+- https://github.com/jump-dev/Convex.jl
