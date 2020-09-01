@@ -14,3 +14,12 @@ Other problems libraries:
 - https://github.com/SciML/SciMLBenchmarks.jl
 
 - https://github.com/SciML/DiffEqProblemLibrary.jl
+
+## mintOC
+
+
+https://mintoc.de/index.php/Main_Page contains a set of benchmark problems arising from optimal control theory:
+
+The main intention is to provide algorithm developers with a set of challenging problems to evaluate their numerical optimization methods. An important focus is given on reproducibility of optimal solutions.
+
+Some of the models are given by ODEs and it would be nice to add them in this repository.
