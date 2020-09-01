@@ -9,4 +9,8 @@ Other problems libraries:
 
 - http://www.nonlinearbenchmark.org/
 
-- https://github.com/jump-dev/Convex.jl
+- https://github.com/jump-dev/Convex.jl   <<
+
+- https://github.com/SciML/SciMLBenchmarks.jl
+
+- https://github.com/SciML/DiffEqProblemLibrary.jl
