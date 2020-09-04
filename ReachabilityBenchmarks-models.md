@@ -1,2 +1,22 @@
-- [ ] BioModel7d
-v
+- [x] BioModel7d
+- [x] BioModel9d
+- [x] BouncingBall (X)
+- [x] Brusselator
+- [x] BuckingColumn
+- [x] CoupledVanDerPol
+- [x] Crane
+- [x] DoubleGyre
+- [x] Elipse
+- [x] FilteredOscilator
+- [ ] FiveDimSys
+- [ ] Helicopter
+- [ ] JetEngine
+- [ ] LinearSwitching
+- [ ] Lorenz
+- [ ] LodkaVolterra
+- [ ] Projectile
+- [ ] Roessler
+- [ ] SLICOT
+- [ ] SpikingNeuron
+- [ ] SpringPendulum
+- [ ] SteamGovernor
