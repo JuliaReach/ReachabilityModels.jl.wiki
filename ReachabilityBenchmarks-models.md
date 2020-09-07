@@ -8,12 +8,12 @@
 - [x] DoubleGyre
 - [x] Elipse
 - [x] FilteredOscilator
-- [ ] FiveDimSys
-- [ ] Helicopter
+- [x] FiveDimSys
+- [x] Helicopter
 - [x] JetEngine (X) (No resuelve para todo el tiempo)
-- [ ] LinearSwitching
-- [ ] Lorenz
-- [ ] LodkaVolterra
+- [x] LinearSwitching (X) (No puede abrir el archivo)
+- [x] Lorenz
+- [x] LodkaVolterra
 - [ ] Projectile
 - [ ] Roessler
 - [ ] SLICOT
