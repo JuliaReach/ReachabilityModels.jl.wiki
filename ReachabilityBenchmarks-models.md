@@ -1,6 +1,6 @@
 - [x] BioModel7d
 - [x] BioModel9d
-- [x] BouncingBall (X)
+- [x] BouncingBall (X) (Error)
 - [x] Brusselator
 - [x] BuckingColumn
 - [x] CoupledVanDerPol
@@ -10,7 +10,7 @@
 - [x] FilteredOscilator
 - [ ] FiveDimSys
 - [ ] Helicopter
-- [ ] JetEngine
+- [x] JetEngine (X) (No resuelve para todo el tiempo)
 - [ ] LinearSwitching
 - [ ] Lorenz
 - [ ] LodkaVolterra
