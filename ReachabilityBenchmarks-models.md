@@ -14,9 +14,9 @@
 - [x] LinearSwitching (X) (No puede abrir el archivo)
 - [x] Lorenz
 - [x] LodkaVolterra
-- [ ] Projectile
-- [ ] Roessler
+- [x] Projectile
+- [x] Roessler
 - [ ] SLICOT
-- [ ] SpikingNeuron
-- [ ] SpringPendulum
-- [ ] SteamGovernor
+- [x] SpikingNeuron (X) Error
+- [x] SpringPendulum
+- [x] SteamGovernor
