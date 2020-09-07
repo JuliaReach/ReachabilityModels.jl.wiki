@@ -17,6 +17,16 @@
 - [x] Projectile
 - [x] Roessler
 - [ ] SLICOT
+    [ ] beam
+    [ ] building
+    [ ] cdplayer
+    [ ] fom
+    [ ] heat
+    [ ] iss
+    [ ] mna1
+    [ ] mna5
+    [ ] motor
+    [ ] pde
 - [x] SpikingNeuron (X) Error
 - [x] SpringPendulum
 - [x] SteamGovernor
