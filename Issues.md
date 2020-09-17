@@ -1,0 +1,3 @@
+- bouncing ball with TMJets
+    - intersection with source invariant in hybrid solve, problem with waiting list type
+    - intersection with invariant in the integration loop, problem with default?
