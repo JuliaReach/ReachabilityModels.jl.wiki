@@ -11,7 +11,7 @@
 - [x] FiveDimSys
 - [x] Helicopter
 - [x] JetEngine (X) (No resuelve para todo el tiempo)
-- [x] LinearSwitching (X) (No puede abrir el archivo)
+- [x] LinearSwitching
 - [x] Lorenz
 - [x] LodkaVolterra
 - [x] Projectile
