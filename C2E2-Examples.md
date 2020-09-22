@@ -1,11 +1,11 @@
 - [ ] Adaptive Curies Control
 - [x] Brusselator
 - [x] Buckling Column
-- [x] Cardiac Cell # Broken (doesn't solve)
-- [x] Jet Engine # Broken (doesn't solve)
+- [x] Cardiac Cell
+- [x] Jet Engine
 - [x] Linear Thermostat
-- [x] Navigation System # Broken (I don't know how to do the invariants)
+- [x] Navigation System # Broken
 - [x] Powertrain Control # Broken (Polyhedra fails?)
-- [ ] Helicopter (Can't find the matrix)
+- [x] Helicopter
 - [x] Robot Arm
 - [x] Van der Pol
