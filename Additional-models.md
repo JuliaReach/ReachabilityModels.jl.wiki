@@ -1,0 +1,1 @@
+- [Piecewise linear Rössler-like circuit](https://iopscience.iop.org/article/10.1088/1742-6596/23/1/014/meta)
